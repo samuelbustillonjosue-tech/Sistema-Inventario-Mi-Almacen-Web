@@ -2,41 +2,41 @@ Listado de API's
 Una breve lista de futuros endpoints que se podrían implementar en Node.js + Express:
 
 Categorías
-- GET /api/categorias [Buscar todas las categorías]
-- GET /api/categorias/:id [Buscar una categoría específica]
-- POST /api/categorias [Registrar una nueva categoría]
-- PUT /api/categorias/:id [Actualizar una categoría]
-- DELETE /api/categorias/:id [Eliminar una categoría]
+- GET /api/categorias
+- GET /api/categorias/:id
+- POST /api/categorias
+- PUT /api/categorias/:id
+- DELETE /api/categorias/:id
 
 Proveedores
-- GET /api/proveedores [Buscar todos los proveedores]
-- GET /api/proveedores/:id [Buscar un proveedor específico]
-- POST /api/proveedores [Registrar un nuevo proveedor]
-- PUT /api/proveedores/:id [Actualizar los datos de un proveedor]
-- DELETE /api/proveedores/:id [Eliminar un proveedor]
+- GET /api/proveedores
+- GET /api/proveedores/:id
+- POST /api/proveedores
+- PUT /api/proveedores/:id
+- DELETE /api/proveedores/:id
 
 Productos
-- GET /api/productos [Buscar todos los productos con información relacionada a su categoría y proveedor]
-- GET /api/productos/:id [Buscar un producto específico]
-- POST /api/productos [Registrar un nuevo producto]
-- PUT /api/productos/:id [Actualizar los datos de un producto]
-- DELETE /api/productos/:id [Eliminar un producto]
+- GET /api/productos
+- GET /api/productos/:id
+- POST /api/productos
+- PUT /api/productos/:id
+- DELETE /api/productos/:id
 
 Usuarios
-- GET /api/usuarios [Buscar los usuarios registrados]
-- GET /api/usuarios/:id [Buscar un usuario específico]
-- POST /api/usuarios [Registrar un nuevo usuario]
-- PUT /api/usuarios/:id [Actualizar los datos de un usuario]
-- DELETE /api/usuarios/:id [Eliminar un usuario]
+- GET /api/usuarios
+- GET /api/usuarios/:id
+- POST /api/usuarios
+- PUT /api/usuarios/:id
+- DELETE /api/usuarios/:id
 
 Movimientos de inventario
-- GET /api/movimientos [Buscar los movimientos de inventario]
-- GET /api/movimientos/:id [Buscar un movimiento específico]
-- POST /api/movimientos [Registrar una entrada o salida de inventario]
-- PUT /api/movimientos/:id [Actualizar un movimiento]
-- DELETE /api/movimientos/:id [Eliminar un movimiento]
+- GET /api/movimientos
+- GET /api/movimientos/:id
+- POST /api/movimientos
+- PUT /api/movimientos/:id
+- DELETE /api/movimientos/:id
 
 Consultas específicas de inventario
-- GET /api/productos/:id/stock [Buscar el stock calculado de un producto a partir de sus movimientos de entrada y salida]
-- GET /api/productos/:id/movimientos [Buscar los movimientos asociados a un producto]
-- GET /api/productos/bajo-stock [Buscar productos donde el stock se encuentre por debajo del stock mínimo recomendado]
+- GET /api/productos/:id/stock
+- GET /api/productos/:id/movimientos
+- GET /api/productos/bajo-stock
